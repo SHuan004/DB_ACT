@@ -1,0 +1,4 @@
+Generado: 2025-08-18T20:05:12.174Z
+TB_PRESUPUESTOSXPERIODOS - Error: Cannot insert the value NULL into column 'FLD_ITEMONTOTOTAL', table 'BD_ABASTECIMIENTO.dbo.TB_PRESUPUESTOSXPERIODOS'; column does not allow nulls. INSERT fails.
+TB_MATERIALES - Error: Cannot insert the value NULL into column 'FLD_ITECODIGO', table 'BD_ABASTECIMIENTO.dbo.TB_MATERIALES'; column does not allow nulls. INSERT fails.
+TB_EXISTENCIAS - Error: Cannot insert the value NULL into column 'FLD_ITECODIGO', table 'BD_ABASTECIMIENTO.dbo.TB_EXISTENCIAS'; column does not allow nulls. INSERT fails.

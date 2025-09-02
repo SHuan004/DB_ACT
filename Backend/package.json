@@ -12,6 +12,8 @@
     "pkgroll": "pkgroll",
     "format": "prettier --write .",
     "build": "npx tsc && pkgroll",
+    "sync": "tsx src/sync/syncAllTables.ts",
+    "retry": "tsx src/sync/retryErroredTables.ts",
     "start": "node dist/index.js"
   },
   "keywords": [],
@@ -37,6 +39,7 @@
     "joi": "^17.13.3",
     "json2csv": "^6.0.0-alpha.2",
     "jsonwebtoken": "^9.0.2",
+    "mssql": "^11.0.1",
     "multer": "^1.4.5-lts.2",
     "pdfkit": "^0.16.0",
     "pkgroll": "^2.6.1",
@@ -50,6 +53,7 @@
   "devDependencies": {
     "@types/lodash": "^4.17.16",
     "@types/morgan": "^1.9.9",
+    "@types/mssql": "^9.1.7",
     "@types/node": "^22.10.6",
     "@types/validator": "^13.12.2",
     "morgan": "^1.10.0",

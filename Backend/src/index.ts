@@ -1,6 +1,6 @@
 import 'dotenv/config';
 import app from './app';
-import { initDatabaseTrazaFactura } from './config/databaseTrazaFactura';
+import { initDatabaseTrazaFactura } from './config/databaseEnti';
 
 const PORT = Number(process.env.PORT) || 3002;
 

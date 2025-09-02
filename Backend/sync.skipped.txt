@@ -1,0 +1,4 @@
+Generado: 2025-08-18T20:05:12.174Z
+TB_BODEGAS - Motivo: Tabla TB_BODEGAS saltada: columnas extra en destino con datos no nulos -> FLD_Vigencia
+TB_ORDENESCOMPRA - Motivo: Tabla TB_ORDENESCOMPRA saltada: columnas extra en destino con datos no nulos -> FLD_CARGO, FLD_ID_TIPOFINANCIAMIENTO
+TB_RECEPCIONES - Motivo: Tabla TB_RECEPCIONES saltada: columnas extra en destino con datos no nulos -> FLD_FECHADOC, FLD_CARGO, FLD_DESCUENTO
