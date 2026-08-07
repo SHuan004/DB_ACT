@@ -1,6 +1,6 @@
 {
   "name": "trazafactura",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "",
   "main": "dist/index.js",
   "type": "commonjs",
@@ -28,7 +28,6 @@
     "@types/json2csv": "^5.0.7",
     "@types/jsonwebtoken": "^9.0.8",
     "@types/multer": "^1.4.12",
-    "@types/pdfkit": "^0.13.9",
     "bcrypt": "^6.0.0",
     "bcryptjs": "^2.4.3",
     "cors": "^2.8.5",
@@ -41,7 +40,6 @@
     "jsonwebtoken": "^9.0.2",
     "mssql": "^11.0.1",
     "multer": "^1.4.5-lts.2",
-    "pdfkit": "^0.16.0",
     "pkgroll": "^2.6.1",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
